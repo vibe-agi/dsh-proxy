@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-proxy
+      name: '@local/dsh-proxy'

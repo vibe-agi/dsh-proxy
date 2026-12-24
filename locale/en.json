@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Model proxy",
+    "description": "Adds a Model proxy page to Settings for routing DSH's outbound requests made through Node's fetch() — model calls, web search and fetch, and HTTP MCP servers — through the HTTP or HTTPS proxy you enter. Enable it, enter the proxy URL, optionally list hosts that stay direct, and save; changes apply immediately without a restart. SOCKS is not supported. Telemetry stays direct, localhost always connects directly, and model-authored worker processes are not covered."
+  }
+}
